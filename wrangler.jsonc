@@ -9,7 +9,23 @@
 	"compatibility_date": "2025-08-26",
 	"observability": {
 		"enabled": true
-	}
+	},
+	"send_email": [
+		{
+			"name": "EMAIL"
+		}
+	],
+	"triggers": {
+		"crons": [
+			"*/30 * * * *"
+		]
+	},
+	"r2_buckets": [
+		{
+			"bucket_name": "mailtemp-bucket",
+			"binding": "mailtemp_bucket"
+		}
+	]
 	/**
 	 * Smart Placement
 	 * Docs: https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
